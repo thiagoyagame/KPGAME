@@ -20,7 +20,7 @@
             android:value="ca-app-pub-4105543667352464~1211792583" />
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.thiagoyagame.cloudraining.MainActivity"
             android:exported="true"
             android:screenOrientation="sensorLandscape"
             android:configChanges="orientation|screenSize|keyboardHidden">

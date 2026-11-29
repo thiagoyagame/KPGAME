@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.thiagoyagame.kpgame"
+    namespace = "com.thiagoyagame.cloudraining"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.thiagoyagame.kpgame"
+        applicationId = "com.thiagoyagame.cloudraining"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
