@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Cloudraining"
+rootProject.name = "KPGAME"
 include(":app")
  
